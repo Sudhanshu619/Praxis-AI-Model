@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).parent / "src"))
 
 import gradio as gr  # noqa: E402
 
-from config import DISCLAIMER, SUBJECTS  # noqa: E402
+from config import SUBJECTS  # noqa: E402
 from predict import predict  # noqa: E402
 
 # ----------------------------------------------------------------- styling --
@@ -206,8 +206,6 @@ HEADER = (
     '<div class="sl-deco">🌱💡📚</div></div>'
 )
 
-FOOTER = f'<div class="sl-note">ⓘ Note: {html.escape(DISCLAIMER)}</div>'
-
 CLASS_STYLE = {  # category -> (css class, trophy)
     "Good": ("good", "🏆"),
     "Average": ("average", "🏆"),
@@ -318,7 +316,6 @@ with gr.Blocks(title="StudentLearningAI (Demo)") as demo:
             gr.HTML('<div class="card-title"><div class="icon-chip green">📊</div>Prediction Results'
                     '<span class="badge">✔ Model Ready</span></div>')
             results = gr.HTML(_initial_results())
-    gr.HTML(FOOTER)
 
     inputs = [attendance, quiz, assignment, subject]
     btn.click(run, inputs, results)
