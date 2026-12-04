@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches / build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Secrets / local config
+.env
+.env.*
+*.pem
+*.key
+.hf_token
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+flagged/
+gradio_cached_examples/
+.gradio/
+
+# NOTE: models/student_model.joblib, models/metrics.json and
+# data/synthetic_students.csv are intentionally tracked (small, synthetic).
