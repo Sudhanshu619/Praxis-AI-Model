@@ -23,6 +23,11 @@ learning actions using a transparent rule-based engine.
 > model reproduces the rule used to generate the synthetic labels, **not**
 > real-world accuracy. Do not use it to make decisions about real students.
 
+## Screenshot
+![StudentLearningAI dashboard showing student inputs, the predicted performance category, a demo-only model score and personalised learning recommendations](docs/screenshot.png)
+
+*The Gradio dashboard running locally with the default inputs. All data shown comes from the synthetic demo model.*
+
 ## Features
 - Random Forest classifier predicting one of three performance categories.
 - Inputs: attendance (%), quiz score, assignment score, subject.
@@ -36,6 +41,7 @@ Python 3.12 · scikit-learn · pandas / NumPy · joblib · Gradio · pytest
 ## Project layout
 ```
 app.py                 Gradio interface (also the Hugging Face Spaces entry point)
+docs/screenshot.png    dashboard screenshot used in this README
 src/config.py          paths and constants
 src/generate_data.py   synthetic dataset generator (standard library only)
 src/train.py           trains the Random Forest, saves model + metrics
